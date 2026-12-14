@@ -1,0 +1,6 @@
+v0.2.8
+- Interfaz operativa más limpia, sin textos promocionales ni guías redundantes.
+- Exportación por mascota de historias clínicas a CSV.
+- Historia clínica imprimible / Guardar como PDF, incluye vacunas.
+- Exportación de todas las consultas CSV con desbloqueo de propietaria.
+- No cambian pacientes, caja ni respaldos.

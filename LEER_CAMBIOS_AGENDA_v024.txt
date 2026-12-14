@@ -1,0 +1,7 @@
+SUMI VET 0.2.4 - Agenda semanal corregida
+
+La nueva vista semanal aparece en Agenda y se alterna con Vista del día.
+Se corrigieron errores de JavaScript de la version 0.2.3.
+La actualización no modifica la base de datos.
+
+Para actualizar una instalación con registros existentes: utilizar el parche pequeño y NO reemplazar la carpeta data.

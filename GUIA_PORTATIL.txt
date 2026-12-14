@@ -1,0 +1,49 @@
+SUMI VET CONNECT PREMIUM v0.2.0 - GUIA DE INSTALACION PARA CRISTINA
+===========================================================
+
+IMPORTANTE: esta entrega contiene los datos incluidos en el archivo original
+del 30 de noviembre de 2026. No incorpora cambios posteriores en tu laptop.
+Si tienes registros recientes, transfiere tambien la carpeta data actual
+(consulta con el responsable del sistema antes de reemplazarla).
+
+1. COPIA el ZIP completo a tu laptop por un medio privado (USB recomendado).
+2. Haz clic derecho sobre el ZIP > Extraer todo.
+3. Mueve la carpeta extraida "Sumi Vet Connect" a C:\SumiVetCristina
+   (o a una ubicacion permanente, no dentro del ZIP ni de OneDrive).
+4. Abre la carpeta y haz doble clic en Iniciar_Sumi_Vet.exe.
+   La PRIMERA VEZ necesita conexion a internet para descargar y verificar
+   automaticamente Node.js oficial para Windows (NO se instala en Windows).
+   No requiere instalar Node.js, npm, VS Code ni SQLite manualmente.
+5. Se abrira el navegador predeterminado con http://127.0.0.1:3100/
+   y al final de la pagina tendras el enlace Ingresar al panel.
+6. Ejecuta CREAR_ACCESO_DIRECTO.cmd solo una vez.
+7. Comprueba la clave de ingreso y la segunda clave de Administracion.
+   Reportes no pide la segunda clave.
+8. Abre Caja: al finalizar la jornada, primero cierra caja y despues
+   selecciona Finalizar jornada y cerrar Sumi Vet.
+9. Comprueba en Administracion el estado de las copias automaticas;
+   como respaldo adicional, copia los backups a una memoria USB externa.
+
+PUBLICACION WEB: la web de clientes no se publica automaticamente con
+la instalacion. Hace falta configurar una vez el repositorio de GitHub
+Pages desde Administracion. Luego habra un boton de publicar cambios.
+
+NO BORRES la carpeta data: contiene pacientes, imagenes, ventas, citas.
+NO SUBAS esta carpeta a internet. Solo el sitio publico exportado se publica.
+Si aparece la pantalla Configurar Sumi Vet como si no existieran
+usuarios, no la completes; pide ayuda para verificar que leyo la BD.
+
+SI AL INICIAR NO FUNCIONA:
+- Revisa que Windows sea Windows 10/11 de 64 bits.
+- La primera vez, revisa tu conexion a internet y permite acceso a nodejs.org
+- Lee logs/servidor.log y logs/instalacion.log
+- Cierra otra copia de Sumi Vet que ya utilice el puerto 3100.
+- No desactives el antivirus para hacer funcionar la aplicacion.
+
+SEGURIDAD v0.2.0: Al pulsar "Finalizar jornada y cerrar Sumi Vet",
+se invalidan todas las sesiones. Al reiniciar, Brave pedira ingresar la
+contrasena nuevamente (tambien si la pestana anterior quedo abierta).
+
+RECUPERACION: lee COMO_RECUPERAR_MIS_DATOS.txt. Las copias guardadas
+solo en esta laptop NO protegen contra daño fisico del disco. Guarda
+regularmente una copia completa en USB o nube privada.

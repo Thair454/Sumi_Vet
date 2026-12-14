@@ -1,0 +1,48 @@
+SUMI VET CONNECT PREMIUM v0.2.1 - DOS GOOGLE DRIVE
+
+Se conserva TODO el sistema: pacientes, caja, historias, SQLite, fotos y cierre seguro.
+
+1. Una sola vez en la laptop de Cristina:
+   - Instalar Google Drive para ordenadores (software gratuito de Google).
+   - Iniciar sesion en la primera cuenta de Google de Cristina.
+   - Desde el menu de Drive, agregar su SEGUNDA cuenta de Google.
+   - Dentro de la unidad/carpeta de CADA cuenta, crear una carpeta privada
+     llamada 'Respaldos Sumi Vet'. No compartirla con el publico.
+   - Activar verificacion en dos pasos en ambas cuentas.
+
+2. En Sumi Vet ir a Administracion -> Respaldos (pide segunda clave).
+   - En Google Drive 1 pulsar 'Elegir carpeta', seleccionar la carpeta
+     creada DENTRO de la primera cuenta, y 'Guardar y respaldar'.
+   - Repetir exactamente con Google Drive 2, usando LA OTRA cuenta.
+   - Los botones 'Elegir carpeta' abren el selector nativo de Windows.
+     Si falla el selector, pegar la ruta absoluta manualmente.
+
+3. Cada respaldo se hace primero en disco y luego se copia a las DOS
+   carpetas elegidas, cuando esas carpetas estén disponibles.
+   Google Drive para ordenadores sincroniza sus archivos con internet.
+   IMPORTANTE: 'Copia preparada para sincronizar' no garantiza subida.
+   Verificar que Drive no muestre errores ni sincronizaciones pendientes.
+   Abrir cada cuenta en https://drive.google.com/ y comprobar el respaldo.
+
+4. Si la laptop se malogra: desde otra computadora entrar a una de las
+   cuentas de Drive, descargar el respaldo COMPLETO (carpeta con
+   manifest.json y data/sumi-vet.sqlite + data/uploads), instalar Sumi Vet,
+   cerrar Sumi Vet y restaurar la carpeta 'data' del respaldo.
+   Realizar una prueba de restauracion con copia aislada antes del uso real.
+
+5. Protección y limitaciones:
+   - Los archivos de respaldo NO tienen cifrado propio adicional; Google
+     Drive usa su protección estándar. Por eso utiliza cuentas privadas con
+     verificación en dos pasos, y NO compartas la carpeta.
+   - Los respaldos contienen datos personales de clientes. Evita usar el
+     Drive de terceros sin autorización explícita de la veterinaria.
+   - La copia en la nube solo sube si Google Drive para ordenadores está
+     funcionando, hay internet y espacio libre suficiente en cada cuenta.
+   - El sistema conserva hasta 14 copias locales y en cada carpeta vinculada.
+   - No borres los respaldos al migrar ni sobrescribas SQLite mientras Sumi
+     Vet esté abierto.
+   - Verificar periódicamente una restauración real.
+
+Esta entrega incluye datos del ZIP original, NO los cambios que se hayan
+registrado después en el equipo del desarrollador. No reemplazar la base
+mas reciente con una version anterior.

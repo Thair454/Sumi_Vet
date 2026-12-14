@@ -1,0 +1,23 @@
+SUMI VET CONNECT v0.2.2 — CITAS Y RECORDATORIOS
+
+PROBLEMA CORREGIDO
+El aviso de citas ya no contiene enlaces 127.0.0.1 imposibles de abrir desde celulares de clientes.
+
+WEB PUBLICA PARA RESPONDER
+En Administración > Datos y contacto configura Enlace HTTPS de tu web pública, solo cuando esté publicada (por ejemplo https://ejemplo.pages.dev).
+La exportación incluye confirmar-cita.html con dos botones: confirmar o solicitar otra hora por WhatsApp. No actualiza SQLite: Cristina debe registrar la respuesta manualmente.
+Mientras no tengas una dirección HTTPS real, el mensaje pedirá responder directamente por WhatsApp y NO incluirá enlace roto.
+
+RECORDATORIOS
+Agenda muestra las citas de mañana con botones Abrir WhatsApp y Marcar enviado. El envío NO es automático y la confirmación del envío es manual. Si la fecha/hora de la cita cambia, reaparecerá como pendiente.
+El envío automático sin intervención exigiría API oficial de WhatsApp Business, consentimiento, plantillas y posiblemente cargos.
+
+INSTALACION
+1. Cierra Sumi Vet; respalda tu carpeta original, especialmente data/.
+2. Para una instalación existente usa SOLO PARCHE v0.2.2, nunca reemplaces data/.
+3. Para pruebas en otra laptop usa el ZIP COMPLETO v0.2.2 (incluye datos de muestra antiguos).
+4. Inicia el sistema. Abre Agenda y revisa Recordatorios para mañana.
+5. Prueba un mensaje con tu número personal, comprueba que abre el WhatsApp correcto y marca enviado tras pulsar Enviar.
+6. Para la prueba de enlace público, publica primero la web y configura su URL exacta; luego exporta de nuevo y verifica desde un celular diferente.
+
+IMPORTANTE: la web pública NO guarda pacientes ni citas y no puede editar la base SQLite local. No simular la confirmación automática.

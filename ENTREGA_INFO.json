@@ -1,0 +1,14 @@
+{
+  "release": "0.2.0",
+  "os": "Windows 10/11 x64",
+  "runtime": "Node.js 22.23.5 Win x64",
+  "runtime_source": "https://nodejs.org/dist/v22.23.5/win-x64/node.exe",
+  "runtime_sha256": "247e9693d316da9857e44990e5e11709f596f18112251b8026ec6eed80bdf38a",
+  "runtime_behavior": "downloads once on first run and checks sha256",
+  "pets": 4,
+  "owners": 3,
+  "photos": 3,
+  "data_source": "received ZIP snapshot 2026-11-30",
+  "security": "server revokes all sessions on confirmed shutdown and every fresh start; backup snapshots contain no active sessions",
+  "external_backup": "optional destination configured once from Administration -> Backups; automatically mirrored when connected"
+}

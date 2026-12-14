@@ -1,0 +1,6 @@
+Sumi Vet Connect Premium v0.2.0 - Estado de los datos incluidos
+Registros del archivo original recibido el 30/11/2026.
+Mascotas: 4
+Propietarios: 3
+Fotografias: 3
+AVISO: cambios hechos despues de ese ZIP no estan incluidos.

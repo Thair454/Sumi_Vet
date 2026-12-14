@@ -1,0 +1,74 @@
+SUMI VET CONNECT - COPIAS DE SEGURIDAD Y RECUPERACION (v0.2.0)
+===============================================================
+
+1. QUE RESPALDA SUMI VET
+En Administracion > Respaldos se realizan copias consistentes de la base
+SQLite con pacientes, mascotas, propietarios, citas, vacunas, inventario,
+ventas y caja; junto con las fotografias subidas al sistema.
+Cada copia contiene:
+  SumiVet_FECHA_HORA_ID/manifest.json
+  SumiVet_FECHA_HORA_ID/data/sumi-vet.sqlite
+  SumiVet_FECHA_HORA_ID/data/uploads/*.webp, *.jpg, *.png
+
+2. DONDE SE GUARDAN AUTOMATICAMENTE
+Normalmente en: Documentos\Respaldos Sumi Vet\Automaticos
+La ruta exacta aparece en Administracion > Respaldos.
+- Se intenta crear una copia cuando inicia Sumi Vet.
+- Durante su uso, se revisa cada hora si ya hay una copia del dia.
+- Al finalizar la jornada y cerrar el programa se crea otra copia forzada.
+- La tarea diaria de Windows a las 20:30 solo funciona si Windows la
+  autorizo; comprobar que aparezca la insignia en Administracion.
+- Normalmente se conservan las 14 copias mas recientes de esa carpeta.
+- El programa verifica integridad de SQLite y archivos.
+
+3. ¡IMPORTANTE! SI SE MALOGRA EL DISCO DE LA LAPTOP
+La carpeta Documentos suele estar en el MISMO disco. Si el disco se
+rompe o se pierde la laptop, tanto la aplicacion como los respaldos
+locales pueden desaparecer. NECESITAS UNA SEGUNDA COPIA FUERA DE ELLA.
+Recomendacion: en Administracion > Respaldos, configurar UNA VEZ un
+destino externo, como E:\\Respaldos_SumiVet en USB o una carpeta de nube
+PRIVADA. Sumi Vet copiara automaticamente nuevos respaldos allí mientras
+la unidad este conectada. Si la USB no está conectada, solo queda la copia
+local: revisar el aviso del panel y conectarla pronto.
+Una USB desconectada no puede recibir copias automáticas.
+En una carpeta de nube, verifica que la sincronizacion se completó.
+Protege esas copias porque contienen datos personales de clientes.
+
+4. COMO CONFIGURAR O GUARDAR UNA COPIA FUERA DEL EQUIPO
+A) Ideal: en Administración > Respaldos configura un destino externo
+   UNA VEZ y pulsa Guardar destino y crear copia externa. Deja la unidad
+   conectada durante el uso o conéctala para recuperar copias pendientes.
+   Si no hay unidad externa configurada, sigue la copia manual:
+B) Cierra la jornada para generar el ultimo respaldo.
+C) Abre Administracion > Respaldos y anota la ruta de copias.
+D) Abre esa carpeta desde el Explorador de Windows.
+E) Copia la carpeta COMPLETA mas reciente 'SumiVet_FECHA_HORA_ID' a una
+   memoria USB u otro equipo de confianza. No copies solo manifest.json.
+F) Comprueba que en la USB esten manifest.json, data/sumi-vet.sqlite y
+   la carpeta data/uploads. Repite este paso con frecuencia.
+G) Alternativamente, configura sincronizacion de la carpeta de respaldos
+   en un servicio en nube y VERIFICA que los archivos llegaron a la nube.
+No subas esos archivos a una carpeta publica ni a GitHub Pages.
+
+5. RECUPERACION TRAS AVERIA
+A) Consigue un equipo Windows nuevo y copia el paquete portatil de
+   Sumi Vet a C:\SumiVetCristina (sin abrirlo todavia).
+B) Busca en la USB/nube el respaldo mas reciente que tenga manifest.json.
+C) En la NUEVA instalacion, con Sumi Vet COMPLETAMENTE CERRADO,
+   reemplaza C:\SumiVetCristina\data\sumi-vet.sqlite por el SQLite de
+   la copia. Reemplaza tambien la carpeta data\uploads por la del respaldo.
+   No copies la carpeta entera del respaldo encima de la carpeta del
+   programa: solo los dos elementos indicados.
+D) Si existen archivos sumi-vet.sqlite-wal o -shm en la instalacion nueva,
+   NO mezcles esos archivos antiguos con la base recuperada. Haz esta
+   operacion solo con el sistema detenido; retira esos archivos de destino.
+E) Inicia 'Iniciar_Sumi_Vet.exe'. Debe solicitar la contraseña habitual.
+F) Verifica mascotas, vacunas, fotos, inventario y ventas. Si aparece
+   'Configurar Sumi Vet' como una instalacion vacia, DETENTE y pide ayuda.
+G) Configura nuevamente respaldos en la laptop nueva y conserva la USB.
+
+Si el equipo anterior aun inicia, es preferible migrar desde una copia
+actualizada creada con el programa. No sobreescribas datos en marcha.
+
+AVISO: SIN COPIA EN USB, OTRO EQUIPO O NUBE PRIVADA NO ES POSIBLE GARANTIZAR
+LA RECUPERACION DE LOS DATOS SI SE DAÑA EL DISCO DE LA LAPTOP.

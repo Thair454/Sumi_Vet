@@ -1,0 +1,23 @@
+SUMI VET CONNECT PREMIUM v0.2.0 - INSTRUCCIONES PARA CRISTINA
+
+1. Descarga este ZIP y elige Extraer todo.
+2. Mueve la carpeta "Sumi Vet Connect" a C:\SumiVetCristina.
+3. Doble clic en Iniciar_Sumi_Vet.exe. La primera vez necesita internet.
+4. Pulsa Ingresar al panel e introduce la clave habitual.
+5. Reportes no solicita segunda clave; Administracion si la solicita.
+6. Cuando termines: Cierre de Caja > Cerrar Caja > Finalizar jornada
+   y cerrar Sumi Vet. El programa guarda respaldo y cierra la sesion.
+7. Al abrir de nuevo al dia siguiente, debe pedir clave nuevamente.
+
+COPIAS DE SEGURIDAD
+- Guardado local automatico: en Documentos\Respaldos Sumi Vet\Automaticos
+- Para protegerte SI FALLA LA LAPTOP: conecta USB o carpeta privada
+  sincronizada, entra a Administracion > Respaldos y configura una vez
+  el destino externo. Por ejemplo E:\Respaldos_SumiVet.
+- La carpeta debe seguir disponible cuando se realiza una copia.
+- Revisa que el panel marque "Respaldo externo al dia".
+- NO publiques copias de datos de pacientes en Google, GitHub o la web.
+- Para recuperar tras averia: consulta COMO_RECUPERAR_MIS_DATOS.txt
+
+AVISO: la web para clientes no esta publicada aun. La primera publicacion
+requiere configurar una cuenta gratuita de alojamiento web.
